@@ -4,7 +4,7 @@
 * White boards can be your issue queue, your interface design tool, your whatever. Use them!
 * When Post-Its are not enough, use a task manager like [trello](http://trello.com)
 
-## Use [UMN Github](https://github.umn.edu/new)
+## Use Github
 
 * The Issue queue allows you to create, claim or assign tasks.
 * Wikis are great for documentation.
